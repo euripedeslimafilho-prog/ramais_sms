@@ -1,0 +1,42 @@
+name: ramais_sms
+description: "Aplicativo de Ramais e Unidades da Secretaria Municipal da Saúde."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: any
+  cloud_firestore: any
+  shared_preferences: ^2.5.5
+  url_launcher: ^6.3.2
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  video_player: ^2.11.1
+  video_player_win: ^3.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1 # <-- A ferramenta mágica instalada aqui
+
+# --- CONFIGURAÇÃO DO NOVO ÍCONE DO APP ---
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon_app.png" # Ele vai puxar a logo que você subiu!
+  min_sdk_android: 23
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/logo.png
+    - assets/gits_logo.png
+    - assets/abertura.mp4
